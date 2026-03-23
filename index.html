@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>スクールクエスト ～放課後の伝説～</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrap">
+    <div class="game-container">
+      <header class="header">
+        <div class="stats">
+          <span class="name" id="player-name">しょうがくせい</span>
+          <span class="lv" id="player-lv">Lv.1</span>
+          <span class="day" id="player-day">1日目</span>
+          <div class="hpmp">
+            <span class="hp" id="player-hp">H:30/30</span>
+            <span class="mp" id="player-mp">M:10/10</span>
+            <span class="gold" id="player-gold">G:50</span>
+          </div>
+        </div>
+        <div class="state-label" id="state-label"></div>
+      </header>
+
+      <main class="main" id="main">
+        <div class="bg-lines" id="bg-lines"><span></span><span></span></div>
+
+        <section class="screen-title" id="screen-title">
+          <h1>スクール<br>クエスト</h1>
+          <p class="sub">～放課後の伝説～</p>
+          <button type="button" class="btn-start" id="btn-start">はじめる</button>
+        </section>
+
+        <section class="screen-explore hidden" id="screen-explore">
+          <div class="map-info" id="map-info">学校周辺</div>
+          <div class="map-grid" id="map-grid"></div>
+          <div class="dpad">
+            <button type="button" class="dpad-btn" id="btn-up" aria-label="上">↑</button>
+            <div class="dpad-row">
+              <button type="button" class="dpad-btn" id="btn-left" aria-label="左">←</button>
+              <button type="button" class="dpad-btn" id="btn-down" aria-label="下">↓</button>
+              <button type="button" class="dpad-btn" id="btn-right" aria-label="右">→</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen-battle hidden" id="screen-battle">
+          <p class="enemy-emoji" id="enemy-emoji"></p>
+          <div class="enemy-name" id="enemy-name"></div>
+          <div class="enemy-hp-wrap"><div class="enemy-hp-bar" id="enemy-hp-bar" style="width:100%"></div></div>
+        </section>
+
+        <section class="screen-gameover hidden" id="screen-gameover">
+          <h2>全滅した...</h2>
+          <p>先生に叱られ、<br>目の前が真っ暗になった。</p>
+          <button type="button" class="btn-title" id="btn-gameover-title">タイトルへ</button>
+        </section>
+      </main>
+
+      <div class="log" id="log">
+        <div class="line">小学校へようこそ...</div>
+      </div>
+
+      <div class="commands hidden" id="commands">
+        <button type="button" class="cmd-btn" id="cmd-attack">⚡ たたかう</button>
+        <div class="spell-wrap">
+          <button type="button" class="cmd-btn" id="cmd-spell">✨ じゅもん</button>
+          <div class="spell-menu" id="spell-menu"></div>
+        </div>
+        <button type="button" class="cmd-btn" disabled>👜 どうぐ</button>
+        <button type="button" class="cmd-btn run" id="cmd-run">にげる</button>
+      </div>
+
+      <footer class="footer">COMMAND WINDOW SYSTEM</footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
